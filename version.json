@@ -2,8 +2,8 @@
   "versionCode": 3,
   "versionName": "0.3",
   "apk": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/apk/QuizApp-0.3.apk",
-  "notes": "Fragen sind jetzt geschützt (verschlüsselt).",
-  "contentVersion": 3,
-  "content": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/content/content-3.bin",
+  "notes": "Timer, Serien einzeln, Bestenliste",
+  "contentVersion": 4,
+  "content": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/content/content-4.bin",
   "contentMinVersionCode": 3
 }
