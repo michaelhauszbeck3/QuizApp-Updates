@@ -2,8 +2,8 @@
   "versionCode": 3,
   "versionName": "0.3",
   "apk": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/apk/QuizApp-0.3.apk",
-  "notes": "Timer, Serien einzeln, Bestenliste",
-  "contentVersion": 4,
-  "content": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/content/content-4.bin",
+  "notes": "Dragonball Z mit 100 Fragen",
+  "contentVersion": 5,
+  "content": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/content/content-5.bin",
   "contentMinVersionCode": 3
 }
