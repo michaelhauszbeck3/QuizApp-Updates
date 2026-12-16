@@ -2,8 +2,8 @@
   "versionCode": 3,
   "versionName": "0.3",
   "apk": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/apk/QuizApp-0.3.apk",
-  "notes": "Dragonball Z mit 100 Fragen",
-  "contentVersion": 5,
-  "content": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/content/content-5.bin",
+  "notes": "Zeit stoppt beim Berühren einer Antwort",
+  "contentVersion": 6,
+  "content": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/content/content-6.bin",
   "contentMinVersionCode": 3
 }
