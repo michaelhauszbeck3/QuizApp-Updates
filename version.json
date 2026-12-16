@@ -2,8 +2,8 @@
   "versionCode": 3,
   "versionName": "0.3",
   "apk": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/apk/QuizApp-0.3.apk",
-  "notes": "Two and a Half Men mit 100 Fragen",
-  "contentVersion": 10,
-  "content": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/content/content-10.bin",
+  "notes": "Neues Design der Antworten",
+  "contentVersion": 11,
+  "content": "https://raw.githubusercontent.com/michaelhauszbeck3/QuizApp-Updates/main/content/content-11.bin",
   "contentMinVersionCode": 3
 }
